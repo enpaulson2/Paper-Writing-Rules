@@ -65,3 +65,24 @@ These are formatting placeholders, not actual publications.
 Create a distinct file for each paper under a journal folder such as `IoT_Journal/`, `TWC/`, `TCOM/` or `TAES/`. State the exact working title, method, network scenario, reviewer constraints, allowed changes, evidentiary boundaries, page target and journal-specific reference policy. For a new manuscript, review and approve the adapted rules before substantial rewriting.
 
 **Existing paper-specific rulebook:** [Adaptive Block SCA Writing Rules](IoT_Journal/Adaptive_Block_SCA_Writing_Rules.md).
+
+
+## 9. Sentence-by-sentence editorial and technical review (2026-11-27)
+1. Review each sentence for grammatical correctness, subject–verb agreement, tense, technical precision, unnecessary repetition, unambiguous referents and IEEE-appropriate academic tone.
+2. Record **original sentence**, **recommended revision**, **reason**, and **technical implication** for each nontrivial change. Do not silently change scientific meaning.
+3. Assign every Introduction sentence a purpose: system context, technical limitation, specific gap, problem scope, method motivation, contribution or transition that advances the argument. Remove or relocate material with no defensible role.
+4. Test Introduction and Abstract claims against the **exact current manuscript title**, modeled quantities, optimization variables, algorithm and evidence; do not expand the claimed scope to match a generic topic.
+5. Review paragraph order for causal and logical continuity. Ensure that each limitation motivates a modeled design choice rather than an unaddressed general challenge.
+6. Check first-use acronym definitions once across the manuscript, with consistent later abbreviations; retain a distinct symbols register to prevent one symbol serving unrelated meanings or redundant symbols for the same quantity.
+7. Before accepting edits, inspect local context (preceding and following sentences), citations and cross-references so a grammatical rewrite does not introduce an unsupported claim.
+8. Use a review-first workflow: propose and verify modifications before committing; preserve user/Overleaf edits and record the source commit SHA.
+
+## 10. End-to-end mathematical consistency gate (2026-11-27)
+1. Build an inventory of sets, indices, constants, inputs, states, decision variables, optimization iterates and evaluation metrics, including definitions, domains and units.
+2. Trace each quantity from its initial definition to the channel/SINR model, objective, constraints, surrogate, algorithm pseudocode and evaluation; flag unused, undefined, multiply defined or inconsistently indexed symbols.
+3. Verify dimensional consistency, summation domains, active-link masks, time/slot indices, interference contributors, normalization ranges, noise units and link feasibility.
+4. Separate exogenous measurements/fixed weights from power-dependent rates and interference; verify that derivatives and optimization variables respect that distinction.
+5. Check every transformation or bound algebraically, including inequality direction, equality conditions, convexity/concavity, gradients, constraint feasibility and the domain of approximations.
+6. Verify block updates against the original problem, proximal/regularization definitions, algorithm ordering, initialization, termination and the assumptions needed for any monotonicity or convergence claim.
+7. Check whether the stated evaluation metric is actually computed by the described model; identify provenance gaps rather than inventing missing equations, data or experiments.
+8. Classify issues as editorial, notation-only, derivation correction or scientific/model change; require explicit author review before changing assumptions, mathematics, experimental settings or claims.
