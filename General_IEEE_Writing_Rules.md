@@ -91,7 +91,7 @@ Create a distinct file for each paper under a journal folder such as `IoT_Journa
 8. Classify issues as editorial, notation-only, derivation correction or scientific/model change; require explicit author review before changing assumptions, mathematics, experimental settings or claims.
 
 
-## 11. Author rule set PW-01 to PW-18 (merged 2026-12-22)
+## 11. Author rule set PW-01 to PW-19 (updated 2026-12-22)
 These rules were merged from a paper-level rulebook and apply to all manuscripts. Their IDs are kept because revision trackers cite them. If they conflict with sections 1-10, these rules apply.
 
 | ID | Rule |
@@ -114,3 +114,4 @@ These rules were merged from a paper-level rulebook and apply to all manuscripts
 | PW-16 | Verify full compilation and inspect the PDF for equation/table widths, captions, references, numbering and page count. Report exactly which checks ran; a source edit or isolated compile is not a full-document compile. |
 | PW-17 | End the Introduction, after the contributions, with a short paper-organization paragraph. Cite every later section through automatic references. |
 | PW-18 | Do not print square boxes (QED symbols) at the end of proofs. In IEEEtaes.cls, set `\renewcommand{\IEEEQED}{}` in the preamble. |
+| PW-19 | Spread citations to the authors' own papers across the manuscript. Cite each one where it supports a specific statement, not several in one sentence or list, so that they do not appear as a consecutive block in the reference list. Check the compiled list. |
