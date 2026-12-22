@@ -91,7 +91,7 @@ Create a distinct file for each paper under a journal folder such as `IoT_Journa
 8. Classify issues as editorial, notation-only, derivation correction or scientific/model change; require explicit author review before changing assumptions, mathematics, experimental settings or claims.
 
 
-## 11. Author rule set PW-01 to PW-27 (updated 2026-12-22)
+## 11. Author rule set PW-01 to PW-28 (updated 2026-12-22)
 These rules were merged from a paper-level rulebook and apply to all manuscripts. Their IDs are kept because revision trackers cite them. If they conflict with sections 1-10, these rules apply.
 
 | ID | Rule |
@@ -123,3 +123,4 @@ These rules were merged from a paper-level rulebook and apply to all manuscripts
 | PW-25 | Write technically. Do not use signposting sentences that only announce what the text will do (for example, "The following subsection reviews ..." or "This subsection uses ..."). End a paragraph with its technical consequence, and link ideas through mechanisms, causes and quantities. The paper-organization paragraph (PW-17) is the only exception. Name benchmarks (PW-23) inside a technical statement. |
 | PW-26 | Organize Related Works in about three themes, each in short paragraphs. State what each cited work does technically, checked against its abstract, and end each theme with the limitation relevant to the paper. Place numerical results that only illustrate an analysis (for example, a bound) in the analysis section, next to the derivation. |
 | PW-27 | Avoid long paragraphs. Give each paragraph one topic, aim for at most about 100 words, and split at the change of topic, including after equations and in the results. Write the Introduction background, before Related Works, in three paragraphs. |
+| PW-28 | Include a table of main notation, cited directly after the paper-organization paragraph, in full papers. List only symbols that the paper uses, and check each one for collisions and for a definition in the text. |
