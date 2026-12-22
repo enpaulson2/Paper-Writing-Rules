@@ -91,7 +91,7 @@ Create a distinct file for each paper under a journal folder such as `IoT_Journa
 8. Classify issues as editorial, notation-only, derivation correction or scientific/model change; require explicit author review before changing assumptions, mathematics, experimental settings or claims.
 
 
-## 11. Author rule set PW-01 to PW-21 (updated 2026-12-22)
+## 11. Author rule set PW-01 to PW-22 (updated 2026-12-22)
 These rules were merged from a paper-level rulebook and apply to all manuscripts. Their IDs are kept because revision trackers cite them. If they conflict with sections 1-10, these rules apply.
 
 | ID | Rule |
@@ -117,3 +117,4 @@ These rules were merged from a paper-level rulebook and apply to all manuscripts
 | PW-19 | Spread citations to the authors' own papers across the manuscript. Cite each one where it supports a specific statement, not several in one sentence or list, so that they do not appear as a consecutive block in the reference list. Place the last of them 3-4 positions before the final reference (for example, [26] or [27] of 30). Check the compiled list. |
 | PW-20 | Do not name authors in the running text when reviewing prior work (no "Surname et al. [x]"). Write "the authors in [x]", "the work in [x]", or "... was proposed in [x]", and vary the form. Names of established methods, such as Gauss-Markov or Kalman, are allowed. |
 | PW-21 | Write the Conclusion in the past tense, including subordinate clauses: what was investigated, formulated, derived, developed and observed. The future-work sentence is the only exception (for example, "Future work could consider ..."). |
+| PW-22 | Do not put numerical results in the Abstract: no percentages, factors, error values, runtimes or sample sizes. State the findings in words, within the evaluated conditions, and report the numbers in the results section. |
