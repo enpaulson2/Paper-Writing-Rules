@@ -1,5 +1,5 @@
 # General IEEE Paper Writing Rules
-**Status:** Shared baseline, version 1.0 (2026-11-12)  
+**Status:** Shared baseline, version 1.1 (2026-12-22)  
 **Applies to:** IEEE journal/conference manuscript drafting unless overridden by verified venue requirements or an approved paper-specific rulebook.  
 **Canonical repository:** `enpaulson2/Paper-Writing-Rules`
 
@@ -14,7 +14,7 @@
 1. Avoid *must, can, will, shall* in ordinary research prose. Prefer *should, would, may, could* only for genuinely conditional or uncertain statements. Use direct declarative present tense for established mathematical statements and implemented algorithm operations.
 2. Avoid rhetorical fillers and generic transitions (e.g., “Nowadays,” “It is worth noting,” “Overall,” “Together”). Organize paragraphs around a single technical point.
 3. Do not claim “optimal,” “guaranteed,” “significant,” “state-of-the-art,” “robust” or “scalable” without proof, appropriate statistics or explicit evaluation.
-4. Expand and define technical acronyms once; use consistent terminology and notation throughout.
+4. Expand and define technical acronyms at first use in the abstract and again at first use in the main text; use consistent terminology and notation throughout.
 5. Write the paper's actual technical contribution, not a marketing claim or a generic methodological summary.
 
 ## 3. Introduction, Related Work, and contributions
@@ -27,12 +27,14 @@
 
 ## 4. Complete IEEE bibliographic metadata
 1. Use the official IEEE abbreviated journal and conference-proceedings names consistently and format references with the appropriate IEEE bibliography style, typically `\bibliographystyle{IEEEtran}`.
-2. **Journal articles:** list verified authors, published title, standard journal abbreviation, volume, issue, page range or article number, **publication month**, and **publication year**, where assigned.
+2. **Journal articles:** list verified authors, published title, standard journal abbreviation, volume, issue, page range or article number, **publication month**, and **publication year**, where assigned. The month and year follow the first-online convention in item 4.
 3. **Conference papers:** list verified authors, title, standard abbreviated proceedings venue, actual conference **city and country**, **month and year**, and page range or article number where available; include exact event dates when verifiable and useful.
-4. Final issue metadata supersedes preliminary early-access metadata. Label genuine early-access references explicitly and do not manufacture unassigned fields.
+4. Use the **first-online month and year** together with the final volume, issue and pages. If the first-online date is not verified, use the issue date and record this in the revision tracker. Label genuine early-access references explicitly and do not manufacture unassigned fields.
 5. Protect acronyms (such as `{LEO}`, `{IoT}` and `{SCA}`) in BibTeX article titles. Avoid duplicated entries and inconsistent citation keys.
-6. **DOI inclusion is optional**, not required by these rules. Existing accurate DOI metadata may remain. Do not invent or duplicate DOI strings.
+6. **DOI:** show it only for the authors' own early-access papers, which have no volume or pages yet. Do not invent or duplicate DOI strings.
 7. Audit reference author/title/date/venue metadata against a credible publisher or conference record. Prior bibliographies serve as starting points, not unquestionable sources.
+8. Cite IEEE publications only. Do not cite arXiv; use the published IEEE version.
+9. Print author names in full when consecutive references share the same authors (no dashes): `CTLdash_repeated_names = "no"` in IEEEtran.
 
 ### Typical IEEE journal reference format
 A. B. Author and C. D. Author, “Article title,” *IEEE Trans. Wireless Commun.*, vol. xx, no. x, pp. xxx–xxx, Mon. YYYY.
@@ -55,6 +57,7 @@ These are formatting placeholders, not actual publications.
 3. Never insert unverified numerical improvements or unexplained causal claims.
 4. Figures, tables and algorithms require meaningful captions, correct references and readable formatting.
 5. Verify simulation parameter provenance and metric definitions; identify unresolved details instead of fabricating them.
+6. Use a white background and no title inside the drawing; the caption is the title. Place each figure near the text that discusses it.
 
 ## 7. Journal preparation
 1. Follow the target publication's current official LaTeX class, manuscript structure and submission requirements.
@@ -73,7 +76,7 @@ Create a distinct file for each paper under a journal folder such as `IoT_Journa
 3. Assign every Introduction sentence a purpose: system context, technical limitation, specific gap, problem scope, method motivation, contribution or transition that advances the argument. Remove or relocate material with no defensible role.
 4. Test Introduction and Abstract claims against the **exact current manuscript title**, modeled quantities, optimization variables, algorithm and evidence; do not expand the claimed scope to match a generic topic.
 5. Review paragraph order for causal and logical continuity. Ensure that each limitation motivates a modeled design choice rather than an unaddressed general challenge.
-6. Check first-use acronym definitions once across the manuscript, with consistent later abbreviations; retain a distinct symbols register to prevent one symbol serving unrelated meanings or redundant symbols for the same quantity.
+6. Check that each acronym is defined once in the abstract and once in the main text, with consistent later abbreviations; retain a distinct symbols register to prevent one symbol serving unrelated meanings or redundant symbols for the same quantity.
 7. Before accepting edits, inspect local context (preceding and following sentences), citations and cross-references so a grammatical rewrite does not introduce an unsupported claim.
 8. Use a review-first workflow: propose and verify modifications before committing; preserve user/Overleaf edits and record the source commit SHA.
 
@@ -86,3 +89,28 @@ Create a distinct file for each paper under a journal folder such as `IoT_Journa
 6. Verify block updates against the original problem, proximal/regularization definitions, algorithm ordering, initialization, termination and the assumptions needed for any monotonicity or convergence claim.
 7. Check whether the stated evaluation metric is actually computed by the described model; identify provenance gaps rather than inventing missing equations, data or experiments.
 8. Classify issues as editorial, notation-only, derivation correction or scientific/model change; require explicit author review before changing assumptions, mathematics, experimental settings or claims.
+
+
+## 11. Author rule set PW-01 to PW-18 (merged 2026-12-22)
+These rules were merged from a paper-level rulebook and apply to all manuscripts. Their IDs are kept because revision trackers cite them. If they conflict with sections 1-10, these rules apply.
+
+| ID | Rule |
+| --- | --- |
+| PW-01 | Align title, abstract, research gap, contributions, model, algorithm, results and conclusion around the same actual scope. |
+| PW-02 | Write a self-contained abstract covering problem, gap, method and supported findings. Track acronym first use independently in abstract and main text; avoid unused one-off abbreviations. |
+| PW-03 | Distinguish inputs, estimated quantities, decision variables, assumptions and implementation behavior. Use one precise term for each concept across text, equations, tables, captions and algorithms. |
+| PW-04 | Define symbols, index domains, dimensions, units and timing at first use. Avoid symbol collisions and use dimensionally valid normalization. |
+| PW-05 | State the hypotheses and validity domain of every theorem, bound and guarantee. Editorial consistency, conditional mathematical validity and empirical verification are different statuses. |
+| PW-06 | Limit performance claims to evaluated conditions. Do not infer unmeasured causal mechanisms from plots or claim universal superiority, robustness, optimality or integrity guarantees without adequate evidence. |
+| PW-07 | Make algorithms, equations, proofs and diagrams describe the same sequence, information availability, approximation and stopping rule. |
+| PW-08 | Define plotted metrics, averaging populations, evaluation horizons, initialization/warm-up, units, thresholds and benchmark settings sufficiently for reproduction. Never invent missing settings or data. |
+| PW-09 | Explain fair-comparison limitations, including different information, temporal priors, feasible sets, calibration and computational budgets. |
+| PW-10 | Recheck numerical gains and every affected table, caption, discussion passage, abstract and conclusion whenever evaluation ranges or figures change. Separate illustrative/extrapolated data from actual experiments. |
+| PW-11 | Target 30–35 relevant references and at least five relevant author publications, following the author's established preference. Prefer IEEE Transactions/Magazines; exclude MDPI/Elsevier. Do not pad citations. |
+| PW-12 | Verify references against primary publication records. Follow the author's first-online date convention; distinguish this date from final issue metadata, do not infer it from a DOI year, and avoid duplicate DOI rendering. Use citation keys rather than hard-coded reference numbers. |
+| PW-13 | Use normal IEEE template formatting without gratuitous bold emphasis. Preserve approved figure/table locations and mathematical meaning; propose substantive changes for author review. |
+| PW-14 | Give every individual revision its own tracker row: source comment or issue, location, before, after, rationale, status and commit. Do not highlight or strike through text in the paper or in review copies; record changes in the tracker only (author decision, 2026-12-22). |
+| PW-15 | Respect author section locks and explicitly list deferred issues. An author lock does not certify technical verification. Check current GitHub HEAD before applying approved changes. |
+| PW-16 | Verify full compilation and inspect the PDF for equation/table widths, captions, references, numbering and page count. Report exactly which checks ran; a source edit or isolated compile is not a full-document compile. |
+| PW-17 | End the Introduction, after the contributions, with a short paper-organization paragraph. Cite every later section through automatic references. |
+| PW-18 | Do not print square boxes (QED symbols) at the end of proofs. In IEEEtaes.cls, set `\renewcommand{\IEEEQED}{}` in the preamble. |
