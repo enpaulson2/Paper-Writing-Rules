@@ -1,5 +1,5 @@
 # General IEEE Paper Writing Rules
-**Status:** Shared baseline, version 1.2 (2026-12-23)  
+**Status:** Shared baseline, version 1.3 (2026-12-28)  
 **Applies to:** IEEE journal/conference manuscript drafting unless overridden by verified venue requirements or an approved paper-specific rulebook.  
 **Canonical repository:** `enpaulson2/Paper-Writing-Rules`
 
@@ -92,7 +92,7 @@ Create a distinct file for each paper under a journal folder such as `IoT_Journa
 8. Classify issues as editorial, notation-only, derivation correction or scientific/model change; require explicit author review before changing assumptions, mathematics, experimental settings or claims.
 
 
-## 11. Author rule set PW-01 to PW-37 (updated 2026-12-23)
+## 11. Author rule set PW-01 to PW-38 (updated 2026-12-28)
 These rules were merged from a paper-level rulebook and apply to all manuscripts. Their IDs are kept because revision trackers cite them. If they conflict with sections 1-10, these rules apply.
 
 | ID | Rule |
@@ -134,3 +134,4 @@ These rules were merged from a paper-level rulebook and apply to all manuscripts
 | PW-35 | Name each section and subsection after what it contains or measures (for example, "Protection-Level Performance"). Avoid headings that are vague or that can be misread outside the field. A heading or method name also has to be accurate for every step it covers. When a heading changes, update the related captions and text. |
 | PW-36 | Check every statement about an algorithm, benchmark, parameter or experiment against the code and stored results, not only against earlier text. When a statement and the code differ, correct the statement or rerun the experiment, and record which one was done. |
 | PW-37 | Use the GitHub repository linked to Overleaf as the only working copy. Pull before each edit, preserve the author's changes, then compile, inspect the PDF, record the change in the tracker, commit and push. Pull into Overleaf before editing there. Review the paper section by section, and lock each section after approval. Keep one copy of each source package, without duplicate archives or nested copies. |
+| PW-38 | Maintain one reusable `Professor_Review.tex` in the same GitHub/Overleaf project as `main.tex`, using the same template and shared bibliography/assets. Include only the sections selected by the author for the current professor-review round, with the supporting references needed for that round; omit other sections. The review copy is a controlled draft for that round, not a second canonical full manuscript. During review, record proposed edits and unresolved comments without silently treating them as approved changes to locked text. When the author explicitly approves and locks the reviewed section(s), reconcile the latest author/professor edits and synchronize the agreed text into both `main.tex` and `Professor_Review.tex`; check affected notation, citations, cross-references and claims, compile both files, and record the lock, source versions and changes in the revision tracker. Do not advance merely because a review was sent or comments were addressed: the author confirms the lock. Only after that synchronization and lock, move to the next author-selected section and replace the review copy's body with just that next section (or explicitly selected group), retaining only the title/context, definitions and references needed to understand and compile that round. Do not automatically carry previous sections into later review copies. Reuse the same review filename rather than accumulating duplicate source packages, and preserve concurrent edits. |
