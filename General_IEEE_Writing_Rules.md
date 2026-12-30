@@ -1,5 +1,5 @@
 # General IEEE Paper Writing Rules
-**Status:** Shared baseline, version 1.3 (2026-12-28)  
+**Status:** Shared baseline, version 1.4 (2026-12-30)  
 **Applies to:** IEEE journal/conference manuscript drafting unless overridden by verified venue requirements or an approved paper-specific rulebook.  
 **Canonical repository:** `enpaulson2/Paper-Writing-Rules`
 
@@ -29,7 +29,7 @@
 1. Use the official IEEE abbreviated journal and conference-proceedings names consistently and format references with the appropriate IEEE bibliography style, typically `\bibliographystyle{IEEEtran}`.
 2. **Journal articles:** list verified authors, published title, standard journal abbreviation, volume, issue, page range or article number, **publication month**, and **publication year**, where assigned. The month and year follow the first-online convention in item 4.
 3. **Conference papers:** list verified authors, title, standard abbreviated proceedings venue, actual conference **city and country**, **month and year**, and page range or article number where available; include exact event dates when verifiable and useful.
-4. Use the **first-online month and year** together with the final volume, issue and pages. If the first-online date is not verified, use the issue date and record this in the revision tracker. Label genuine early-access references explicitly and do not manufacture unassigned fields.
+4. Use the **first-online month and year** together with the final volume, issue and pages. When the final issue is assigned and its month falls in the **same year** as the first-online date, the issue month may be used instead (for example, online in Oct. 2026 and issued in Dec. 2026: Dec. 2026). If the issue falls in a later year, keep the first-online month and year. If the first-online date is not verified, use the issue date and record this in the revision tracker. Label genuine early-access references explicitly and do not manufacture unassigned fields.
 5. Protect acronyms (such as `{LEO}`, `{IoT}` and `{SCA}`) in BibTeX article titles. Avoid duplicated entries and inconsistent citation keys.
 6. **DOI:** show it only for the authors' own early-access papers, which have no volume or pages yet. Do not invent or duplicate DOI strings.
 7. Audit reference author/title/date/venue metadata against a credible publisher or conference record. Prior bibliographies serve as starting points, not unquestionable sources.
@@ -108,7 +108,7 @@ These rules were merged from a paper-level rulebook and apply to all manuscripts
 | PW-09 | Explain fair-comparison limitations, including different information, temporal priors, feasible sets, calibration and computational budgets. If methods use different alert or rejection rules, also report the raw events before those rules are applied. |
 | PW-10 | Recheck numerical gains and every affected table, caption, discussion passage, abstract and conclusion whenever evaluation ranges or figures change. Separate illustrative/extrapolated data from actual experiments. |
 | PW-11 | Target 30–35 relevant references and at least five relevant author publications, following the author's established preference. Prefer IEEE Transactions/Magazines; exclude MDPI/Elsevier. Do not pad citations. |
-| PW-12 | Verify references against primary publication records. Follow the author's first-online date convention; distinguish this date from final issue metadata, do not infer it from a DOI year, and avoid duplicate DOI rendering. Use citation keys rather than hard-coded reference numbers. |
+| PW-12 | Verify references against primary publication records. Follow the author's first-online date convention, with the same-year issue-month option in Section 4, item 4; distinguish this date from final issue metadata, do not infer it from a DOI year, and avoid duplicate DOI rendering. Use citation keys rather than hard-coded reference numbers. |
 | PW-13 | Use normal IEEE template formatting without gratuitous bold emphasis. Preserve approved figure/table locations and mathematical meaning; propose substantive changes for author review. |
 | PW-14 | Give every individual revision its own tracker row: source comment or issue, location, before, after, rationale, status and commit. Do not highlight or strike through text in the paper or in review copies; record changes in the tracker only (author decision, 2026-12-22). |
 | PW-15 | Respect author section locks and explicitly list deferred issues. An author lock does not certify technical verification. Check current GitHub HEAD before applying approved changes. |
